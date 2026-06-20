@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal website for Tika Lestari, software engineer."
+    />
+    <title>Tika Lestari</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <!-- Update your name or short site title here. -->
+        <a class="brand" href="#home" aria-label="Tika Lestari home">TL</a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="sr-only">Open navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Engineer</p>
+          <!-- Update your name and intro headline here. -->
+          <h1>Tika Lestari</h1>
+          <p class="lead">
+            I enjoy learning new concepts, building thoughtful software, and
+            finding steady ways to improve my programming skills.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#contact">Get in touch</a>
+            <!-- Resume PDF lives at /assets/Tika_Lestari_Resume.pdf. -->
+            <a class="button secondary" href="assets/Tika_Lestari_Resume.pdf">
+              View resume
+            </a>
+          </div>
+        </div>
+
+        <div class="profile-panel" aria-label="Profile summary">
+          <!-- Replace profile-placeholder.svg with your own image file later. -->
+          <img
+            src="assets/profile-placeholder.svg"
+            alt="Decorative profile placeholder for Tika Lestari"
+            class="profile-image"
+          />
+          <div>
+            <p class="panel-label">Based in</p>
+            <p class="panel-value">Seattle, Washington</p>
+          </div>
+          <div>
+            <p class="panel-label">Background</p>
+            <p class="panel-value">
+              Computer Science, UI/UX, Information Systems, Business
+              Foundations
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A little more about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <article>
+            <!-- Update your bio text here. -->
+            <p>
+              I grew up in Jakarta, Indonesia. Moved to Calgary at 9 years old
+              and Houston at 11 years old. I lived in Texas until 2021 when I
+              moved to Seattle.
+            </p>
+            <p>
+              I studied Computer Science at The University of Texas at Austin
+              and have 2 minors: Information Systems/UI/UX and Business
+              Foundations.
+            </p>
+            <p>
+              I'm a software engineer who enjoys learning new concepts and
+              consistently looking for ways to improve my programming skills.
+            </p>
+          </article>
+
+          <aside class="quick-facts" aria-label="Quick facts">
+            <div>
+              <span>Education</span>
+              <strong>UT Austin, Computer Science</strong>
+            </div>
+            <div>
+              <span>Minors</span>
+              <strong>Information Systems/UI/UX, Business Foundations</strong>
+            </div>
+            <div>
+              <span>Location</span>
+              <strong>Seattle, WA</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section resume" id="resume">
+        <div class="section-heading">
+          <p class="eyebrow">Resume</p>
+          <h2>Resume</h2>
+        </div>
+        <p>
+          My resume is linked as a local PDF so it works cleanly on GitHub
+          Pages.
+        </p>
+        <!-- Replace /assets/Tika_Lestari_Resume.pdf with your latest resume PDF. -->
+        <a class="button primary" href="assets/Tika_Lestari_Resume.pdf">
+          Open resume PDF
+        </a>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+        </div>
+
+        <div class="contact-links">
+          <!-- Update your contact links here. -->
+          <a href="mailto:tika.dwilestari@gmail.com">
+            <span>Email</span>
+            tika.dwilestari@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/tikalestari">
+            <span>LinkedIn</span>
+            linkedin.com/in/tikalestari
+          </a>
+          <a href="https://github.com/tikalestari">
+            <span>GitHub</span>
+            github.com/tikalestari
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Tika Lestari. Built for GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Tika Lestari profile placeholder</title>
+  <desc id="desc">A simple warm geometric placeholder image with the initials TL.</desc>
+  <rect width="900" height="900" fill="#f2efe8"/>
+  <path d="M0 645L900 325V900H0Z" fill="#d9e4df"/>
+  <path d="M0 0H900V190L0 510Z" fill="#f8d8bd"/>
+  <rect x="172" y="172" width="556" height="556" rx="36" fill="#ffffff" opacity="0.78"/>
+  <text x="450" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="168" font-weight="700" fill="#225457">TL</text>
+</svg>
