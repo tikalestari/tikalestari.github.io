@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Design notes thumbnail</title>
+  <desc id="desc">Abstract interface layout with color swatches.</desc>
+  <rect width="800" height="500" fill="#f2efe8"/>
+  <rect x="92" y="74" width="616" height="352" rx="8" fill="#ffffff" stroke="#ded9ce" stroke-width="8"/>
+  <rect x="132" y="122" width="154" height="256" rx="8" fill="#eaf3f2"/>
+  <rect x="324" y="122" width="344" height="42" rx="8" fill="#225457"/>
+  <rect x="324" y="194" width="156" height="118" rx="8" fill="#9fc7c5"/>
+  <rect x="512" y="194" width="156" height="118" rx="8" fill="#f0c46a"/>
+  <rect x="324" y="342" width="90" height="18" rx="9" fill="#e88972"/>
+  <rect x="434" y="342" width="142" height="18" rx="9" fill="#2f6f73"/>
+  <rect x="596" y="342" width="72" height="18" rx="9" fill="#225457"/>
+</svg>

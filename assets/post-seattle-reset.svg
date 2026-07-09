@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Seattle skyline thumbnail</title>
+  <desc id="desc">Abstract skyline with water and a soft sky.</desc>
+  <rect width="800" height="500" fill="#eaf3f2"/>
+  <rect y="330" width="800" height="170" fill="#9fc7c5"/>
+  <path d="M0 350c75-38 152-38 230 0s154 38 230 0 153-38 230 0 85 36 110 20v130H0z" fill="#2f6f73" opacity=".22"/>
+  <rect x="98" y="245" width="58" height="105" rx="4" fill="#225457"/>
+  <rect x="176" y="210" width="82" height="140" rx="4" fill="#2f6f73"/>
+  <rect x="286" y="250" width="64" height="100" rx="4" fill="#5e8f88"/>
+  <rect x="386" y="184" width="74" height="166" rx="4" fill="#225457"/>
+  <rect x="502" y="232" width="92" height="118" rx="4" fill="#2f6f73"/>
+  <rect x="624" y="270" width="76" height="80" rx="4" fill="#5e8f88"/>
+  <path d="M423 184l18-82 18 82z" fill="#225457"/>
+  <circle cx="650" cy="102" r="46" fill="#f0c46a"/>
+</svg>
