@@ -4,22 +4,25 @@ Simple static personal website built with plain HTML, CSS, and minimal JavaScrip
 
 ## Files
 
-- `index.html` - page content and sections
+- `index.html` - homepage
+- `about.html`, `now.html`, `projects.html`, `resume.html`, `contact.html` - top-level pages
+- `posts/` - writing and note pages
 - `styles.css` - all styling and responsive layout
 - `script.js` - mobile navigation and current footer year
-- `assets/profile-placeholder.svg` - replace with your own profile image when ready
-- `assets/Tika_Lestari_Resume.pdf` - replace with your real resume PDF
+- `assets/tika-profile.jpg` - profile image
+- `assets/Tika_Lestari_Resume.pdf` - current resume PDF
 - `CNAME` - custom domain configuration for `tikalestari.com`
 
 ## Edit Your Content
 
-Open `index.html` and look for comments showing where to update:
+Update the relevant HTML page for the content you want to change:
 
-- Name and intro text
-- Bio
-- Contact links
-- Profile image path
-- Resume PDF path
+- Homepage: `index.html`
+- Bio: `about.html`
+- Posts: files inside `posts/`
+- Current updates: `now.html`
+- Projects: `projects.html`
+- Contact links: `contact.html`
 
 To update your resume, replace:
 
