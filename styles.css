@@ -129,7 +129,7 @@ img {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  grid-template-columns: minmax(0, 1.22fr) minmax(280px, 420px);
   gap: 58px;
   align-items: center;
   min-height: calc(100vh - 72px);
@@ -220,6 +220,8 @@ h3 {
 
 .portrait-wrap {
   position: relative;
+  width: min(100%, 420px);
+  justify-self: end;
   border: 1px solid var(--line);
   border-radius: 22px 22px var(--radius) var(--radius);
   background: var(--surface);
@@ -262,7 +264,7 @@ h3 {
 
 .feature-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 14px;
   padding-top: 0;
 }
@@ -329,6 +331,7 @@ h3 {
 
 .about-photo {
   width: 100%;
+  max-width: 360px;
   aspect-ratio: 1;
   object-fit: cover;
   object-position: 50% 35%;
@@ -468,9 +471,10 @@ blockquote {
 
 .card-gallery {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 220px));
   gap: 14px;
   align-items: start;
+  justify-content: center;
   margin: 10px 0 42px;
 }
 
@@ -545,6 +549,7 @@ blockquote {
 
 .now-photo {
   width: 100%;
+  max-width: 430px;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: 50% 38%;
@@ -600,9 +605,10 @@ blockquote {
 
 .project-screens {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 150px));
   gap: 12px;
   align-items: start;
+  justify-content: end;
 }
 
 .project-screens img {
@@ -648,6 +654,7 @@ blockquote {
 
   .card-gallery {
     grid-template-columns: repeat(2, 1fr);
+    justify-content: stretch;
   }
 }
 
@@ -690,6 +697,10 @@ blockquote {
   .hero {
     gap: 36px;
     min-height: auto;
+  }
+
+  .portrait-wrap {
+    justify-self: start;
   }
 
   .feature-strip,
